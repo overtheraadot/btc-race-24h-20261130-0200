@@ -30,10 +30,11 @@ never the clock, the environment, or unseeded randomness.
 
 ## Dev-window result (local grade)
 
-- Net PnL: **+$12.09 USDC** (after all fees, slippage and impact)
-- Trades: 6 (two round trips: 1 + 3 ladder buys, 2 sells)
+- Net PnL: **+$11.90 USDC** (after all fees, slippage and impact;
+  official `grade-local`, two executions, byte-identical regrade)
+- Trades: 6 (two round trips), win rate 0.50
 - Max drawdown: 0.84%
-- Net PnL at 2x fees: +$11.02
+- Net PnL at 2x fees: +$10.83
 
 The single trade rode the dev window's sustained recovery from ~$58,700
 to ~$59,700; the bot sat out the choppy hours before and after it.
